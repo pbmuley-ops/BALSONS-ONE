@@ -1,0 +1,34 @@
+{
+  "appName": "BALSONS ONE",
+  "fullName": "BALSONS ONE — Enterprise Management & Project Execution Platform",
+  "company": "BALSONS Heavy Lift & Shift",
+  "version": "1.0.0",
+  "bedsVersion": "3.0",
+  "dbName": "BALSONS_ONE_DB",
+  "dbVersion": 1,
+  "demoModeKey": "balsons_demo_mode",
+  "sessionKey": "balsons_session",
+  "themeKey": "balsons_theme",
+  "currency": "INR",
+  "currencySymbol": "₹",
+  "locale": "en-IN",
+  "dateFormat": "DD-MMM-YYYY",
+  "performance": {
+    "startupMs": 3000,
+    "dashboardMs": 2000,
+    "navigationMs": 1000,
+    "saveMs": 2000,
+    "searchMs": 2000,
+    "reportsMs": 10000
+  },
+  "healthThresholds": {
+    "varianceYellowPct": 5,
+    "varianceRedPct": 15,
+    "progressLagYellowPct": 10,
+    "progressLagRedPct": 25,
+    "collectionLagYellowDays": 30,
+    "collectionLagRedDays": 60
+  },
+  "projectIdPrefix": "PRJ",
+  "backupRetention": 20
+}

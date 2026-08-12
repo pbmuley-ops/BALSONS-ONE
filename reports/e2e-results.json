@@ -1,0 +1,249 @@
+{
+  "summary": {
+    "total": 48,
+    "passed": 48,
+    "failed": []
+  },
+  "results": [
+    {
+      "name": "Startup ≤ 3s",
+      "pass": true,
+      "detail": "675ms"
+    },
+    {
+      "name": "Login success",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Demo/projects loaded",
+      "pass": true,
+      "detail": "projects=3"
+    },
+    {
+      "name": "Dashboard render",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Dashboard ≤ 2s",
+      "pass": true,
+      "detail": "28ms"
+    },
+    {
+      "name": "Module loads: leads",
+      "pass": true,
+      "detail": "14ms"
+    },
+    {
+      "name": "Module loads: clients",
+      "pass": true,
+      "detail": "6ms"
+    },
+    {
+      "name": "Module loads: projects",
+      "pass": true,
+      "detail": "11ms"
+    },
+    {
+      "name": "Module loads: site",
+      "pass": true,
+      "detail": "7ms"
+    },
+    {
+      "name": "Module loads: equipment",
+      "pass": true,
+      "detail": "9ms"
+    },
+    {
+      "name": "Module loads: manpower",
+      "pass": true,
+      "detail": "8ms"
+    },
+    {
+      "name": "Module loads: expenses",
+      "pass": true,
+      "detail": "11ms"
+    },
+    {
+      "name": "Module loads: commercial",
+      "pass": true,
+      "detail": "10ms"
+    },
+    {
+      "name": "Module loads: finance",
+      "pass": true,
+      "detail": "7ms"
+    },
+    {
+      "name": "Module loads: procurement",
+      "pass": true,
+      "detail": "13ms"
+    },
+    {
+      "name": "Module loads: stores",
+      "pass": true,
+      "detail": "8ms"
+    },
+    {
+      "name": "Module loads: logistics",
+      "pass": true,
+      "detail": "11ms"
+    },
+    {
+      "name": "Module loads: safety",
+      "pass": true,
+      "detail": "10ms"
+    },
+    {
+      "name": "Module loads: documents",
+      "pass": true,
+      "detail": "7ms"
+    },
+    {
+      "name": "Module loads: maintenance",
+      "pass": true,
+      "detail": "5ms"
+    },
+    {
+      "name": "Module loads: reports",
+      "pass": true,
+      "detail": "25ms"
+    },
+    {
+      "name": "Module loads: admin",
+      "pass": true,
+      "detail": "14ms"
+    },
+    {
+      "name": "Costing budget > 0",
+      "pass": true,
+      "detail": "16000000"
+    },
+    {
+      "name": "Costing has actual",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Costing has forecast",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Costing variance defined",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Profit/margin defined",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Commercial chain",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Outstanding computed",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Health G/Y/R",
+      "pass": true,
+      "detail": "RED"
+    },
+    {
+      "name": "Health reasons visible",
+      "pass": true,
+      "detail": "Collection lag: 56% outstanding"
+    },
+    {
+      "name": "Workflow expense created",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Workflow attendance created",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Workflow invoice+payment",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Workflow document created",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Workflow updated actual cost",
+      "pass": true,
+      "detail": "1461545"
+    },
+    {
+      "name": "SheetJS available",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Excel import parse",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Search ≤ 2s",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Search finds project",
+      "pass": true,
+      "detail": "3"
+    },
+    {
+      "name": "Backup created",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Backup checksum valid",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Viewer can read dashboard",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Viewer cannot admin",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Viewer cannot create projects",
+      "pass": true,
+      "detail": ""
+    },
+    {
+      "name": "Audit trail entries",
+      "pass": true,
+      "detail": "12"
+    },
+    {
+      "name": "Built-in test suite",
+      "pass": true,
+      "detail": "[]"
+    },
+    {
+      "name": "No critical page errors",
+      "pass": true,
+      "detail": ""
+    }
+  ]
+}

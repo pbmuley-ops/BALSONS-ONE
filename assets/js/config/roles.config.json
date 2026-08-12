@@ -1,0 +1,82 @@
+{
+  "roles": [
+    {
+      "id": "admin",
+      "name": "Admin",
+      "level": 100,
+      "description": "Full system access including configuration, users, backup/restore"
+    },
+    {
+      "id": "director",
+      "name": "Director/MD",
+      "level": 90,
+      "description": "Executive oversight across all business modules"
+    },
+    {
+      "id": "management",
+      "name": "Management",
+      "level": 80,
+      "description": "Cross-functional management access"
+    },
+    {
+      "id": "project_manager",
+      "name": "Project Manager",
+      "level": 70,
+      "description": "Owns project execution, site, manpower, equipment allocation"
+    },
+    {
+      "id": "commercial",
+      "name": "Commercial",
+      "level": 65,
+      "description": "Contracts, BOQ, billing, claims, variations"
+    },
+    {
+      "id": "finance",
+      "name": "Finance",
+      "level": 65,
+      "description": "Cash, advances, receivables, payments, profitability"
+    },
+    {
+      "id": "hr",
+      "name": "HR",
+      "level": 60,
+      "description": "Employees, attendance, payroll"
+    },
+    {
+      "id": "site_manager",
+      "name": "Site Manager",
+      "level": 60,
+      "description": "Site operations, daily reports, progress"
+    },
+    {
+      "id": "supervisor",
+      "name": "Supervisor",
+      "level": 45,
+      "description": "Field supervision, attendance, daily reporting"
+    },
+    {
+      "id": "store_purchase",
+      "name": "Store/Purchase",
+      "level": 55,
+      "description": "Procurement, RFQ, PO, GRN, stores inventory"
+    },
+    {
+      "id": "safety",
+      "name": "Safety",
+      "level": 55,
+      "description": "JSA, incidents, inspections"
+    },
+    {
+      "id": "viewer",
+      "name": "Viewer",
+      "level": 20,
+      "description": "Read-only access to permitted modules"
+    },
+    {
+      "id": "auditor",
+      "name": "Auditor",
+      "level": 50,
+      "description": "Read access plus full audit trail review"
+    }
+  ]
+}
