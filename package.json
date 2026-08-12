@@ -1,0 +1,24 @@
+{
+  "name": "workspace",
+  "version": "1.0.0",
+  "description": "**BEDS v3.0 compliant** · Offline-first · Local-first · Vanilla Web Stack",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pbmuley-ops/BALSONS-ONE.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/pbmuley-ops/BALSONS-ONE/issues"
+  },
+  "homepage": "https://github.com/pbmuley-ops/BALSONS-ONE#readme"
+}
