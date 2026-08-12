@@ -1,0 +1,32 @@
+{
+  "modules": [
+    { "id": "dashboard", "name": "Executive Dashboard", "icon": "gauge", "route": "dashboard", "group": "core" },
+    { "id": "leads", "name": "Business Development", "icon": "target", "route": "leads", "group": "commercial" },
+    { "id": "clients", "name": "Clients & Vendors", "icon": "building", "route": "clients", "group": "commercial" },
+    { "id": "projects", "name": "Projects & Contracts", "icon": "briefcase", "route": "projects", "group": "execution" },
+    { "id": "site", "name": "Site Operations", "icon": "hardhat", "route": "site", "group": "execution" },
+    { "id": "equipment", "name": "Equipment & Fleet", "icon": "crane", "route": "equipment", "group": "resources" },
+    { "id": "manpower", "name": "Manpower & HR", "icon": "users", "route": "manpower", "group": "resources" },
+    { "id": "expenses", "name": "Project Expenses", "icon": "wallet", "route": "expenses", "group": "finance" },
+    { "id": "commercial", "name": "Commercial & Billing", "icon": "file-invoice", "route": "commercial", "group": "commercial" },
+    { "id": "finance", "name": "Finance", "icon": "bank", "route": "finance", "group": "finance" },
+    { "id": "procurement", "name": "Procurement", "icon": "cart", "route": "procurement", "group": "supply" },
+    { "id": "stores", "name": "Stores & Inventory", "icon": "box", "route": "stores", "group": "supply" },
+    { "id": "logistics", "name": "Transport & ODC", "icon": "truck", "route": "logistics", "group": "supply" },
+    { "id": "safety", "name": "Safety", "icon": "shield", "route": "safety", "group": "compliance" },
+    { "id": "documents", "name": "Documents", "icon": "folder", "route": "documents", "group": "compliance" },
+    { "id": "maintenance", "name": "Maintenance", "icon": "wrench", "route": "maintenance", "group": "resources" },
+    { "id": "reports", "name": "Reports & Analytics", "icon": "chart", "route": "reports", "group": "core" },
+    { "id": "admin", "name": "Administration", "icon": "settings", "route": "admin", "group": "system" }
+  ],
+  "groups": {
+    "core": "Core",
+    "commercial": "Commercial",
+    "execution": "Execution",
+    "resources": "Resources",
+    "finance": "Finance",
+    "supply": "Supply Chain",
+    "compliance": "Compliance",
+    "system": "System"
+  }
+}
